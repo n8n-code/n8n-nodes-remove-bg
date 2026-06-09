@@ -53,11 +53,26 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Fetch Account Info | Get fetch credit balance and free api calls |
-| Improvement Program | Post improve |
-| Background Removal | Post remove the background of an image |
+<details>
+<summary><b>Fetch Account Info</b> (1 operations)</summary>
+
+- Get Fetch credit balance and free API calls
+
+</details>
+
+<details>
+<summary><b>Improvement Program</b> (1 operations)</summary>
+
+- Post Improve
+
+</details>
+
+<details>
+<summary><b>Background Removal</b> (1 operations)</summary>
+
+- Post Remove the background of an image
+
+</details>
 
 ---
 

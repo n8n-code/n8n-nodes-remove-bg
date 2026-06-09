@@ -5,14 +5,14 @@ import { backgroundRemovalDescription } from './resources/background-removal';
 
 export class RemoveBg implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'remove-bg',
+		displayName: 'Remove Bg',
 		name: 'N8nDevRemoveBg',
 		icon: { light: 'file:./remove-bg.png', dark: 'file:./remove-bg.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'Remove the background of any image',
-		defaults: { name: 'remove-bg' },
+		defaults: { name: 'Remove Bg' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

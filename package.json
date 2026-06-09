@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-remove-bg",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Remove the background of any image",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-remove-bg",
@@ -11,7 +11,7 @@
     "n8n-community-node-package",
     "openapi",
     "swagger",
-    "api",
+    "API",
     "automation",
     "workflow",
     "remove-bg"

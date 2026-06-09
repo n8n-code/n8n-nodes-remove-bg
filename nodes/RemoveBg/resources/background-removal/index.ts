@@ -99,7 +99,7 @@ export const backgroundRemovalDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Bg Image Url",
+			"displayName": "Bg Image URL",
 			"name": "bg_image_url",
 			"type": "string",
 			"default": "",
@@ -277,7 +277,7 @@ export const backgroundRemovalDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Image Url",
+			"displayName": "Image URL",
 			"name": "image_url",
 			"type": "string",
 			"default": "https://www.remove.bg/example-hd.jpg",
